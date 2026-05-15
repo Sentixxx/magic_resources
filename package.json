@@ -1,0 +1,12 @@
+{
+  "name": "magic_resources",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pack": "node scripts/pack-assets.mjs",
+    "init": "node scripts/init-assets.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

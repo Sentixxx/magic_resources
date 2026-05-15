@@ -1,0 +1,1122 @@
+{
+  "version": 1,
+  "archiveFormat": "tar.br",
+  "strategy": {
+    "frames": "archive-by-family",
+    "smallSymbols": "archive",
+    "cardImages": "archive-by-category"
+  },
+  "generatedAt": "2026-05-15T15:04:08.572Z",
+  "packages": [
+    {
+      "id": "core",
+      "archive": "archives/core.tar.br",
+      "target": "public",
+      "quality": 11,
+      "fileCount": 9,
+      "sourceBytes": 240922,
+      "archiveBytes": 227690,
+      "sha256": "05dd32e6ee692b8ba259e4f75ebf47b60de953871382e4298d21825bd73a81e9"
+    },
+    {
+      "id": "fonts-runtime",
+      "archive": "archives/fonts-runtime.tar.br",
+      "target": "public/fonts",
+      "quality": 9,
+      "fileCount": 56,
+      "sourceBytes": 27703684,
+      "archiveBytes": 14023835,
+      "sha256": "44bc0a8cf315210b9c29f19c16c991dade27132187083fdd8083e194b11d76e3"
+    },
+    {
+      "id": "data-fonts",
+      "archive": "archives/data-fonts.tar.br",
+      "target": "public/data/fonts",
+      "quality": 9,
+      "fileCount": 20,
+      "sourceBytes": 16934899,
+      "archiveBytes": 7935480,
+      "sha256": "72a385fd96d29b5d7d1901f2f0f55aa4bbc52ae95e8aadb6ac6fc5984f76bdc2"
+    },
+    {
+      "id": "data-images-site",
+      "archive": "archives/data-images-site.tar.br",
+      "target": "public/data/images/site",
+      "quality": 11,
+      "fileCount": 4,
+      "sourceBytes": 113794,
+      "archiveBytes": 33375,
+      "sha256": "d76c54e382a343f6992f5fea9b88417103199c1316c5bf30e896ae671e4a21e3"
+    },
+    {
+      "id": "data-images-cardImages-root",
+      "archive": "archives/data-images-cardImages-root.tar.br",
+      "target": "public/data/images/cardImages",
+      "quality": 9,
+      "fileCount": 10,
+      "sourceBytes": 587738,
+      "archiveBytes": 542979,
+      "sha256": "c64e9a5558aacd69ab7665208a84ae9d1997f046a17f3e3a295fbd16fdf296f6"
+    },
+    {
+      "id": "data-images-cardImages-bleedEdge",
+      "archive": "archives/data-images-cardImages-bleedEdge.tar.br",
+      "target": "public/data/images/cardImages/bleedEdge",
+      "quality": 9,
+      "fileCount": 3,
+      "sourceBytes": 76191,
+      "archiveBytes": 21402,
+      "sha256": "58da8d117cf647c6820359785e74b14c4e895400405861f97f3757733ebc4973"
+    },
+    {
+      "id": "data-images-cardImages-expedition",
+      "archive": "archives/data-images-cardImages-expedition.tar.br",
+      "target": "public/data/images/cardImages/expedition",
+      "quality": 9,
+      "fileCount": 26,
+      "sourceBytes": 12251201,
+      "archiveBytes": 11603762,
+      "sha256": "ecf50150eb6d7388ff3ea00c207b44ca97784509f9fe9ada92019f6ed9b7537a"
+    },
+    {
+      "id": "data-images-cardImages-future",
+      "archive": "archives/data-images-cardImages-future.tar.br",
+      "target": "public/data/images/cardImages/future",
+      "quality": 9,
+      "fileCount": 28,
+      "sourceBytes": 3755119,
+      "archiveBytes": 3697486,
+      "sha256": "55e28c83ea3a6ca0cf8f4d2e23a3de35c87c752e3a75dbde5d0a350af3e2eb84"
+    },
+    {
+      "id": "data-images-cardImages-invention",
+      "archive": "archives/data-images-cardImages-invention.tar.br",
+      "target": "public/data/images/cardImages/invention",
+      "quality": 9,
+      "fileCount": 2,
+      "sourceBytes": 725755,
+      "archiveBytes": 707820,
+      "sha256": "1694521a980fdbb7cc36cda8890ee4cdab2e744cde8df749015c6ef8e201842a"
+    },
+    {
+      "id": "data-images-cardImages-ixalan",
+      "archive": "archives/data-images-cardImages-ixalan.tar.br",
+      "target": "public/data/images/cardImages/ixalan",
+      "quality": 9,
+      "fileCount": 13,
+      "sourceBytes": 13718337,
+      "archiveBytes": 12643646,
+      "sha256": "1f3d9a0574897c928a8d6813b538ee94f175f305994c3b15b5806d67212dd843"
+    },
+    {
+      "id": "data-images-cardImages-legends",
+      "archive": "archives/data-images-cardImages-legends.tar.br",
+      "target": "public/data/images/cardImages/legends",
+      "quality": 9,
+      "fileCount": 1,
+      "sourceBytes": 2669333,
+      "archiveBytes": 2635628,
+      "sha256": "9a01032fbf43ab2cac5bef0abffa475b0a442f9cff1b5562bdfdb3a61f1f7d58"
+    },
+    {
+      "id": "data-images-cardImages-m15",
+      "archive": "archives/data-images-cardImages-m15.tar.br",
+      "target": "public/data/images/cardImages/m15",
+      "quality": 9,
+      "fileCount": 233,
+      "sourceBytes": 92481796,
+      "archiveBytes": 90477563,
+      "sha256": "ea9f29d1f604d0c066d8ff7ab4605908025378be9a89264b8cf0578b5a360547"
+    },
+    {
+      "id": "data-images-cardImages-m15Promo",
+      "archive": "archives/data-images-cardImages-m15Promo.tar.br",
+      "target": "public/data/images/cardImages/m15Promo",
+      "quality": 9,
+      "fileCount": 24,
+      "sourceBytes": 787698,
+      "archiveBytes": 458230,
+      "sha256": "624d43caeab37c4d0351b70f1a1840ce229f76f53e814c92bdb917dbd0b81237"
+    },
+    {
+      "id": "data-images-cardImages-m15Textless",
+      "archive": "archives/data-images-cardImages-m15Textless.tar.br",
+      "target": "public/data/images/cardImages/m15Textless",
+      "quality": 9,
+      "fileCount": 37,
+      "sourceBytes": 14071226,
+      "archiveBytes": 13474509,
+      "sha256": "f6f965923f3a84f3381bfb2df83446c2fbaf45ac55ff852d82afff3578285b42"
+    },
+    {
+      "id": "data-images-cardImages-manaSymbols",
+      "archive": "archives/data-images-cardImages-manaSymbols.tar.br",
+      "target": "public/data/images/cardImages/manaSymbols",
+      "quality": 9,
+      "fileCount": 150,
+      "sourceBytes": 736644,
+      "archiveBytes": 574443,
+      "sha256": "d3a6340bfdfabeff5ff88658449e2213ee11e0f2ca86ad8ccb28d770ebb74aa0"
+    },
+    {
+      "id": "data-images-cardImages-misc",
+      "archive": "archives/data-images-cardImages-misc.tar.br",
+      "target": "public/data/images/cardImages/misc",
+      "quality": 9,
+      "fileCount": 6,
+      "sourceBytes": 206026,
+      "archiveBytes": 174748,
+      "sha256": "a2a79bb2469b788936c2d28ee2bfeba976cc70986e0ed8707901551cac2bc41f"
+    },
+    {
+      "id": "data-images-cardImages-modal",
+      "archive": "archives/data-images-cardImages-modal.tar.br",
+      "target": "public/data/images/cardImages/modal",
+      "quality": 9,
+      "fileCount": 16,
+      "sourceBytes": 11807266,
+      "archiveBytes": 11594484,
+      "sha256": "c83e46d8a92a75bc64a14b37b1e02ba8d92bc4c6a10c6122459ff95d0a46bf8f"
+    },
+    {
+      "id": "data-images-cardImages-planechase",
+      "archive": "archives/data-images-cardImages-planechase.tar.br",
+      "target": "public/data/images/cardImages/planechase",
+      "quality": 9,
+      "fileCount": 1,
+      "sourceBytes": 1643724,
+      "archiveBytes": 1630678,
+      "sha256": "3df4b0d87e222efb241b2086cfcc5738138ea7e8c7db20ec60f82ac59d06bbbf"
+    },
+    {
+      "id": "data-images-cardImages-planeswalker",
+      "archive": "archives/data-images-cardImages-planeswalker.tar.br",
+      "target": "public/data/images/cardImages/planeswalker",
+      "quality": 9,
+      "fileCount": 28,
+      "sourceBytes": 3828663,
+      "archiveBytes": 3519171,
+      "sha256": "8eff285d5a012182b6333a0932eb8ea66429589459d972e6202dadcb19ba9685"
+    },
+    {
+      "id": "data-images-cardImages-saga",
+      "archive": "archives/data-images-cardImages-saga.tar.br",
+      "target": "public/data/images/cardImages/saga",
+      "quality": 9,
+      "fileCount": 14,
+      "sourceBytes": 8996896,
+      "archiveBytes": 8825208,
+      "sha256": "05bc78245d1d42eac29833e1933dabc8bb22cd795ea9a8b087699be500296d85"
+    },
+    {
+      "id": "data-images-cardImages-seventh",
+      "archive": "archives/data-images-cardImages-seventh.tar.br",
+      "target": "public/data/images/cardImages/seventh",
+      "quality": 9,
+      "fileCount": 18,
+      "sourceBytes": 9389681,
+      "archiveBytes": 9311442,
+      "sha256": "a64219142376b1eabf7264b4237e4a5c636124749a0d6324b423a71b7f1d91d3"
+    },
+    {
+      "id": "data-images-cardImages-seventhTextless",
+      "archive": "archives/data-images-cardImages-seventhTextless.tar.br",
+      "target": "public/data/images/cardImages/seventhTextless",
+      "quality": 9,
+      "fileCount": 9,
+      "sourceBytes": 7950133,
+      "archiveBytes": 7739868,
+      "sha256": "5c197bd31d285460833de1b5fef3bc46152aa7195c1630282c897aef2abc3e13"
+    },
+    {
+      "id": "data-images-cardImages-short",
+      "archive": "archives/data-images-cardImages-short.tar.br",
+      "target": "public/data/images/cardImages/short",
+      "quality": 9,
+      "fileCount": 22,
+      "sourceBytes": 837210,
+      "archiveBytes": 610375,
+      "sha256": "7128eac58496628bafb9d2900b01ea9288b764aecc9fcfa502c067a7abb5aa30"
+    },
+    {
+      "id": "data-images-cardImages-storybook",
+      "archive": "archives/data-images-cardImages-storybook.tar.br",
+      "target": "public/data/images/cardImages/storybook",
+      "quality": 9,
+      "fileCount": 15,
+      "sourceBytes": 14473288,
+      "archiveBytes": 14339843,
+      "sha256": "64623829cf3b2c70b571bd98fec81c43695f84a5641a7c7c3484db909e9a77d5"
+    },
+    {
+      "id": "data-images-cardImages-token",
+      "archive": "archives/data-images-cardImages-token.tar.br",
+      "target": "public/data/images/cardImages/token",
+      "quality": 9,
+      "fileCount": 29,
+      "sourceBytes": 2043726,
+      "archiveBytes": 822924,
+      "sha256": "299d1d9599429c4ce03731345fd0cb8bd0e18003fc311a1e4bfb614de7da6ac6"
+    },
+    {
+      "id": "data-images-cardImages-unstable",
+      "archive": "archives/data-images-cardImages-unstable.tar.br",
+      "target": "public/data/images/cardImages/unstable",
+      "quality": 9,
+      "fileCount": 7,
+      "sourceBytes": 188463,
+      "archiveBytes": 98006,
+      "sha256": "6e824f0d364dd8d64e6af348d4e6fc93640ad788cda80e63e1e3ff56ea4601a3"
+    },
+    {
+      "id": "img-root",
+      "archive": "archives/img-root.tar.br",
+      "target": "public/img",
+      "quality": 11,
+      "fileCount": 7,
+      "sourceBytes": 8189,
+      "archiveBytes": 1689,
+      "sha256": "c7e60fe6ca0c23afa1b9b480825cd253dde027f29d8d2a4fdd112a6de9bd9784"
+    },
+    {
+      "id": "img-manaSymbols",
+      "archive": "archives/img-manaSymbols.tar.br",
+      "target": "public/img/manaSymbols",
+      "quality": 11,
+      "fileCount": 576,
+      "sourceBytes": 4768598,
+      "archiveBytes": 4000146,
+      "sha256": "e743f28c4d771b3f4b3c549007a1a2e9e8d7089ac13e5d624ee0ce322e01a928"
+    },
+    {
+      "id": "img-setSymbols",
+      "archive": "archives/img-setSymbols.tar.br",
+      "target": "public/img/setSymbols",
+      "quality": 11,
+      "fileCount": 2520,
+      "sourceBytes": 12984523,
+      "archiveBytes": 1719166,
+      "sha256": "06941b2e3b73cacbeba728ac1838bab896e343362d14b86973ee3808999441c9"
+    },
+    {
+      "id": "img-watermarks",
+      "archive": "archives/img-watermarks.tar.br",
+      "target": "public/img/watermarks",
+      "quality": 11,
+      "fileCount": 56,
+      "sourceBytes": 346514,
+      "archiveBytes": 106897,
+      "sha256": "4bdd9e30095ad9ce4cbbfc1378c2fcd0cbd827459a3d44bfeaf53ff1bb073782"
+    },
+    {
+      "id": "img-tutorial",
+      "archive": "archives/img-tutorial.tar.br",
+      "target": "public/img/tutorial",
+      "quality": 9,
+      "fileCount": 2,
+      "sourceBytes": 167199,
+      "archiveBytes": 121278,
+      "sha256": "5bb0639d99a6a11a64d39d1d917caf20d3f62db49c8c16e591ab40b6135215e7"
+    },
+    {
+      "id": "img-samples",
+      "archive": "archives/img-samples.tar.br",
+      "target": "public/img/samples",
+      "quality": 9,
+      "fileCount": 6,
+      "sourceBytes": 9869768,
+      "archiveBytes": 9874682,
+      "sha256": "c3b8875661363d83c8c3400fcb7e26dce4c5e16d7084325bab06d6ec459d92e0"
+    },
+    {
+      "id": "data-site-samples",
+      "archive": "archives/data-site-samples.tar.br",
+      "target": "public/data/site/images/samples",
+      "quality": 9,
+      "fileCount": 6,
+      "sourceBytes": 9869768,
+      "archiveBytes": 9874682,
+      "sha256": "c3b8875661363d83c8c3400fcb7e26dce4c5e16d7084325bab06d6ec459d92e0"
+    },
+    {
+      "id": "img-frames-root",
+      "archive": "archives/img-frames-root.tar.br",
+      "target": "public/img/frames",
+      "quality": 11,
+      "fileCount": 23,
+      "sourceBytes": 556661,
+      "archiveBytes": 508317,
+      "sha256": "3cec36f0cca12526a327ebe3daddf60fcf35281330c250c226d0cb2d8b3dd6f4"
+    },
+    {
+      "id": "img-frames-8th",
+      "archive": "archives/img-frames-8th.tar.br",
+      "target": "public/img/frames/8th",
+      "quality": 9,
+      "fileCount": 296,
+      "sourceBytes": 195149300,
+      "archiveBytes": 186984231,
+      "sha256": "34e1748b4ecc3565ebef0e3d1802430669604b58114936e47f0721874114a7fa"
+    },
+    {
+      "id": "img-frames-8thPlaytest",
+      "archive": "archives/img-frames-8thPlaytest.tar.br",
+      "target": "public/img/frames/8thPlaytest",
+      "quality": 9,
+      "fileCount": 70,
+      "sourceBytes": 60916535,
+      "archiveBytes": 50846487,
+      "sha256": "8bc031c9ec66d51fea9ea071a006c534e1bc9ce1ea35d878062cab63f3d7406e"
+    },
+    {
+      "id": "img-frames-adventure",
+      "archive": "archives/img-frames-adventure.tar.br",
+      "target": "public/img/frames/adventure",
+      "quality": 9,
+      "fileCount": 42,
+      "sourceBytes": 27225132,
+      "archiveBytes": 26486587,
+      "sha256": "c8b3eaf77d606def30837149ef93434cb92574b04fbbbe5dfc919d5562894b8c"
+    },
+    {
+      "id": "img-frames-akh",
+      "archive": "archives/img-frames-akh.tar.br",
+      "target": "public/img/frames/akh",
+      "quality": 9,
+      "fileCount": 54,
+      "sourceBytes": 19212065,
+      "archiveBytes": 16789159,
+      "sha256": "c54ebdfa0046ebd013fcd675d9a1d397d05f3612420fd642fb1dab3ac314482d"
+    },
+    {
+      "id": "img-frames-attraction",
+      "archive": "archives/img-frames-attraction.tar.br",
+      "target": "public/img/frames/attraction",
+      "quality": 9,
+      "fileCount": 16,
+      "sourceBytes": 446466,
+      "archiveBytes": 346303,
+      "sha256": "b7c6240dc9976da0a711815a3048c57c4a23796e958ec2d893465e56f5997cdd"
+    },
+    {
+      "id": "img-frames-bloomburrowBorderless",
+      "archive": "archives/img-frames-bloomburrowBorderless.tar.br",
+      "target": "public/img/frames/bloomburrowBorderless",
+      "quality": 9,
+      "fileCount": 6,
+      "sourceBytes": 399491,
+      "archiveBytes": 229903,
+      "sha256": "1152d79ef3383e55f7360734e0da9e115ffd9b67b3bd6c43e69fdf0b6a88b4e6"
+    },
+    {
+      "id": "img-frames-breakingNews",
+      "archive": "archives/img-frames-breakingNews.tar.br",
+      "target": "public/img/frames/breakingNews",
+      "quality": 9,
+      "fileCount": 50,
+      "sourceBytes": 45980325,
+      "archiveBytes": 45271950,
+      "sha256": "42dec32f4aa14b4652d2f6a21ec720f13ec1ed7dc2f059fd48f959fcb46dcbc0"
+    },
+    {
+      "id": "img-frames-cardbacks",
+      "archive": "archives/img-frames-cardbacks.tar.br",
+      "target": "public/img/frames/cardbacks",
+      "quality": 9,
+      "fileCount": 8,
+      "sourceBytes": 2611264,
+      "archiveBytes": 2612698,
+      "sha256": "e76797c12d7ea8b1c42d51406444ab4b869b0a7c0902fa93359267cb05f8d2ab"
+    },
+    {
+      "id": "img-frames-class",
+      "archive": "archives/img-frames-class.tar.br",
+      "target": "public/img/frames/class",
+      "quality": 9,
+      "fileCount": 47,
+      "sourceBytes": 6969282,
+      "archiveBytes": 6509213,
+      "sha256": "3d605a45aca1a4a7033e32563904e6e72a83dddf7f2b40e88d1700c6f1c89fd0"
+    },
+    {
+      "id": "img-frames-crystal",
+      "archive": "archives/img-frames-crystal.tar.br",
+      "target": "public/img/frames/crystal",
+      "quality": 9,
+      "fileCount": 61,
+      "sourceBytes": 8683276,
+      "archiveBytes": 8238420,
+      "sha256": "1e294fc85e1290810e58cf68db8f427def9e8af93dfb1e977379ef9ee933a0f0"
+    },
+    {
+      "id": "img-frames-custom",
+      "archive": "archives/img-frames-custom.tar.br",
+      "target": "public/img/frames/custom",
+      "quality": 9,
+      "fileCount": 1588,
+      "sourceBytes": 987354156,
+      "archiveBytes": 936614808,
+      "sha256": "509408cdb533bb20966f876fa46e4b729972ffb00d62e40efb64174f8487be22"
+    },
+    {
+      "id": "img-frames-dmu",
+      "archive": "archives/img-frames-dmu.tar.br",
+      "target": "public/img/frames/dmu",
+      "quality": 9,
+      "fileCount": 42,
+      "sourceBytes": 5202595,
+      "archiveBytes": 5140098,
+      "sha256": "ea3cd5c898b4afd9f91bbfda751e39bb04cd15d8b5179ce6214a0cdd7cfd5399"
+    },
+    {
+      "id": "img-frames-dndModule",
+      "archive": "archives/img-frames-dndModule.tar.br",
+      "target": "public/img/frames/dndModule",
+      "quality": 9,
+      "fileCount": 36,
+      "sourceBytes": 44190,
+      "archiveBytes": 8168,
+      "sha256": "917ef0febeafb4196e9d8df9e414d4c62c3a4d4f5105e55edb9c75f5745ac1be"
+    },
+    {
+      "id": "img-frames-dndSourcebook",
+      "archive": "archives/img-frames-dndSourcebook.tar.br",
+      "target": "public/img/frames/dndSourcebook",
+      "quality": 9,
+      "fileCount": 8,
+      "sourceBytes": 2149414,
+      "archiveBytes": 2128069,
+      "sha256": "642d894438fc4be6c1030c9c150d9e4c917d1d64bdb583ba1b7637936bb1b754"
+    },
+    {
+      "id": "img-frames-dossier",
+      "archive": "archives/img-frames-dossier.tar.br",
+      "target": "public/img/frames/dossier",
+      "quality": 9,
+      "fileCount": 32,
+      "sourceBytes": 31357452,
+      "archiveBytes": 29316104,
+      "sha256": "44d9ed45a8ac0ef4a182fbcff5884eada23997601ca73c8223d10cf05504c259"
+    },
+    {
+      "id": "img-frames-doubleFeature",
+      "archive": "archives/img-frames-doubleFeature.tar.br",
+      "target": "public/img/frames/doubleFeature",
+      "quality": 9,
+      "fileCount": 100,
+      "sourceBytes": 39165454,
+      "archiveBytes": 32155597,
+      "sha256": "9aa8c66b77560e57d3ecf8017f4606f1ea4160e178c16e3fee6ae63efdb2baad"
+    },
+    {
+      "id": "img-frames-draconic",
+      "archive": "archives/img-frames-draconic.tar.br",
+      "target": "public/img/frames/draconic",
+      "quality": 9,
+      "fileCount": 73,
+      "sourceBytes": 40980982,
+      "archiveBytes": 39758110,
+      "sha256": "33d3b32b86318748c2ea1e61cd21f08f2980942f9418ac40cb1fd58b556f1672"
+    },
+    {
+      "id": "img-frames-dungeon",
+      "archive": "archives/img-frames-dungeon.tar.br",
+      "target": "public/img/frames/dungeon",
+      "quality": 9,
+      "fileCount": 55,
+      "sourceBytes": 19269649,
+      "archiveBytes": 18949593,
+      "sha256": "afb245ce75536218f0ccb09008ed9f4ab2a10b08d791ba783b45e3126adfdc3b"
+    },
+    {
+      "id": "img-frames-effects",
+      "archive": "archives/img-frames-effects.tar.br",
+      "target": "public/img/frames/effects",
+      "quality": 9,
+      "fileCount": 2,
+      "sourceBytes": 725896,
+      "archiveBytes": 728581,
+      "sha256": "617edef355718ab87fc69977ff4670f680f46d452c40a71648adf96fb009bd6c"
+    },
+    {
+      "id": "img-frames-elemental",
+      "archive": "archives/img-frames-elemental.tar.br",
+      "target": "public/img/frames/elemental",
+      "quality": 9,
+      "fileCount": 104,
+      "sourceBytes": 48797893,
+      "archiveBytes": 47612044,
+      "sha256": "82925a7f6e1361eed3b454164e8f6040233f97e66d5c25c3eea44d0d17791e77"
+    },
+    {
+      "id": "img-frames-enchantingTales",
+      "archive": "archives/img-frames-enchantingTales.tar.br",
+      "target": "public/img/frames/enchantingTales",
+      "quality": 9,
+      "fileCount": 48,
+      "sourceBytes": 8891640,
+      "archiveBytes": 8402155,
+      "sha256": "6d367cf2de0279486f15fa75df10c6fa8cf4e39115071351232c9eaa82d2170a"
+    },
+    {
+      "id": "img-frames-etched",
+      "archive": "archives/img-frames-etched.tar.br",
+      "target": "public/img/frames/etched",
+      "quality": 9,
+      "fileCount": 208,
+      "sourceBytes": 28869287,
+      "archiveBytes": 27355067,
+      "sha256": "531aa39c8c1cf7b2e8a1d91c096577f5cffe8fa769c1d0c409bee347af80ef47"
+    },
+    {
+      "id": "img-frames-expedition",
+      "archive": "archives/img-frames-expedition.tar.br",
+      "target": "public/img/frames/expedition",
+      "quality": 9,
+      "fileCount": 52,
+      "sourceBytes": 8513710,
+      "archiveBytes": 8159761,
+      "sha256": "dedab3e1e68445194b97515c9efb1faf34efd74afb1c751f2cfca28b170f4ddc"
+    },
+    {
+      "id": "img-frames-extended",
+      "archive": "archives/img-frames-extended.tar.br",
+      "target": "public/img/frames/extended",
+      "quality": 9,
+      "fileCount": 74,
+      "sourceBytes": 30881165,
+      "archiveBytes": 30138840,
+      "sha256": "4581f64784a50631d1ddc0b8500b181753925e6cca738d1b91708b2d45f2da5b"
+    },
+    {
+      "id": "img-frames-fab",
+      "archive": "archives/img-frames-fab.tar.br",
+      "target": "public/img/frames/fab",
+      "quality": 9,
+      "fileCount": 112,
+      "sourceBytes": 50827273,
+      "archiveBytes": 50253488,
+      "sha256": "9e604cf79a89ff125cd1282d68009cec175b87659a4b65c3af3619d35cad1422"
+    },
+    {
+      "id": "img-frames-fable",
+      "archive": "archives/img-frames-fable.tar.br",
+      "target": "public/img/frames/fable",
+      "quality": 9,
+      "fileCount": 68,
+      "sourceBytes": 48801647,
+      "archiveBytes": 47981923,
+      "sha256": "1daa0f27a9c0fc1aab11ad5e64039bd1e0b1cabdac043bac964d3d1261db502d"
+    },
+    {
+      "id": "img-frames-fca",
+      "archive": "archives/img-frames-fca.tar.br",
+      "target": "public/img/frames/fca",
+      "quality": 9,
+      "fileCount": 12,
+      "sourceBytes": 205678,
+      "archiveBytes": 68868,
+      "sha256": "a8f09bd55e6651997c9bd2de7c4d2bb80730a0252e23e99fec50e5e2348b9151"
+    },
+    {
+      "id": "img-frames-future",
+      "archive": "archives/img-frames-future.tar.br",
+      "target": "public/img/frames/future",
+      "quality": 9,
+      "fileCount": 56,
+      "sourceBytes": 2768848,
+      "archiveBytes": 2742685,
+      "sha256": "65bdae45846665962ffb053394432342c90dfb096f05b49b415719099c2dc933"
+    },
+    {
+      "id": "img-frames-ghostfire",
+      "archive": "archives/img-frames-ghostfire.tar.br",
+      "target": "public/img/frames/ghostfire",
+      "quality": 9,
+      "fileCount": 10,
+      "sourceBytes": 22767118,
+      "archiveBytes": 22436070,
+      "sha256": "ca75186d1cddffa763433382adca29b56dcfe8f1946c20d40f28a686db08ff40"
+    },
+    {
+      "id": "img-frames-iko",
+      "archive": "archives/img-frames-iko.tar.br",
+      "target": "public/img/frames/iko",
+      "quality": 9,
+      "fileCount": 58,
+      "sourceBytes": 973533,
+      "archiveBytes": 498779,
+      "sha256": "0737966b3bcfc4f708fb86c2ad35656f6123026df266f12c8cbe04c00b18f3bb"
+    },
+    {
+      "id": "img-frames-invocation",
+      "archive": "archives/img-frames-invocation.tar.br",
+      "target": "public/img/frames/invocation",
+      "quality": 9,
+      "fileCount": 88,
+      "sourceBytes": 37354414,
+      "archiveBytes": 34412632,
+      "sha256": "3bd58cbda9c56b5647a310103defb7046d71707a2c7a66525f4635c72f3ca912"
+    },
+    {
+      "id": "img-frames-ixalan",
+      "archive": "archives/img-frames-ixalan.tar.br",
+      "target": "public/img/frames/ixalan",
+      "quality": 9,
+      "fileCount": 40,
+      "sourceBytes": 8631759,
+      "archiveBytes": 8236004,
+      "sha256": "7339aed16dc1bfeba3d0086ec4b9baf7cada67ed35596deaada9331a6bea0dd4"
+    },
+    {
+      "id": "img-frames-ixalanCoin",
+      "archive": "archives/img-frames-ixalanCoin.tar.br",
+      "target": "public/img/frames/ixalanCoin",
+      "quality": 9,
+      "fileCount": 43,
+      "sourceBytes": 13775360,
+      "archiveBytes": 13092014,
+      "sha256": "71e4ec12ec9d466623cacdcf2a5c2f29a6a85532b062ed3450a44dab7a74a5e2"
+    },
+    {
+      "id": "img-frames-ixalanLegends",
+      "archive": "archives/img-frames-ixalanLegends.tar.br",
+      "target": "public/img/frames/ixalanLegends",
+      "quality": 9,
+      "fileCount": 82,
+      "sourceBytes": 84361970,
+      "archiveBytes": 80950410,
+      "sha256": "6e07ab23c7565eb5dc496ba7bab455541fc866428bc4947b2d80a63155b9c34f"
+    },
+    {
+      "id": "img-frames-kaldheim",
+      "archive": "archives/img-frames-kaldheim.tar.br",
+      "target": "public/img/frames/kaldheim",
+      "quality": 9,
+      "fileCount": 142,
+      "sourceBytes": 30601661,
+      "archiveBytes": 30007031,
+      "sha256": "7d0e1fc0cb5bf15dd81ba2d6fd3cc28ce28d91097f1224b426b1919347800126"
+    },
+    {
+      "id": "img-frames-levelers",
+      "archive": "archives/img-frames-levelers.tar.br",
+      "target": "public/img/frames/levelers",
+      "quality": 9,
+      "fileCount": 56,
+      "sourceBytes": 6102667,
+      "archiveBytes": 5995840,
+      "sha256": "3940e776851af5b7a758292e34db4d01e7c71b1962be8df3c656a7cfafef09f7"
+    },
+    {
+      "id": "img-frames-lotr",
+      "archive": "archives/img-frames-lotr.tar.br",
+      "target": "public/img/frames/lotr",
+      "quality": 9,
+      "fileCount": 91,
+      "sourceBytes": 11532128,
+      "archiveBytes": 8256210,
+      "sha256": "cf37f36b5420475435d0006c38c58e00fcabfbabb21ba7154a9408c6d967e2d5"
+    },
+    {
+      "id": "img-frames-m15",
+      "archive": "archives/img-frames-m15.tar.br",
+      "target": "public/img/frames/m15",
+      "quality": 9,
+      "fileCount": 3028,
+      "sourceBytes": 1001466464,
+      "archiveBytes": 904524148,
+      "sha256": "64ff6a2f1619070d01d025ea4b1c4aabef45015520d241a10e1a63446c17b0d1"
+    },
+    {
+      "id": "img-frames-margins",
+      "archive": "archives/img-frames-margins.tar.br",
+      "target": "public/img/frames/margins",
+      "quality": 9,
+      "fileCount": 16,
+      "sourceBytes": 277649,
+      "archiveBytes": 84277,
+      "sha256": "47e1146dce7c5f966a690ca6bd6c999ef1841c3c3f5edc814bf4c9284a3b73aa"
+    },
+    {
+      "id": "img-frames-memoryCorridor",
+      "archive": "archives/img-frames-memoryCorridor.tar.br",
+      "target": "public/img/frames/memoryCorridor",
+      "quality": 9,
+      "fileCount": 86,
+      "sourceBytes": 37874149,
+      "archiveBytes": 35290277,
+      "sha256": "8b515d3e6f090b269fb612c24ea5279cbeb589dca20780373f8869a930390ee6"
+    },
+    {
+      "id": "img-frames-mh2",
+      "archive": "archives/img-frames-mh2.tar.br",
+      "target": "public/img/frames/mh2",
+      "quality": 9,
+      "fileCount": 56,
+      "sourceBytes": 29741316,
+      "archiveBytes": 29233961,
+      "sha256": "c7b8a34272b4c52380763307ed1767cb8a55e19a12d9110d3acd95ad7216af7c"
+    },
+    {
+      "id": "img-frames-modal",
+      "archive": "archives/img-frames-modal.tar.br",
+      "target": "public/img/frames/modal",
+      "quality": 9,
+      "fileCount": 496,
+      "sourceBytes": 266025735,
+      "archiveBytes": 244832803,
+      "sha256": "115fedbe4a9c61e6ce21b86092277d8353c63e75ae78b8c10ce0db14fb123ff1"
+    },
+    {
+      "id": "img-frames-mysticalArchive",
+      "archive": "archives/img-frames-mysticalArchive.tar.br",
+      "target": "public/img/frames/mysticalArchive",
+      "quality": 9,
+      "fileCount": 187,
+      "sourceBytes": 52815908,
+      "archiveBytes": 49258775,
+      "sha256": "76b4c3602e9bc2a3974b5b51fa1fb8acead8e32ebe242e9f1ef11e4b4ea3c218"
+    },
+    {
+      "id": "img-frames-neo",
+      "archive": "archives/img-frames-neo.tar.br",
+      "target": "public/img/frames/neo",
+      "quality": 9,
+      "fileCount": 168,
+      "sourceBytes": 22572190,
+      "archiveBytes": 22130351,
+      "sha256": "08e10a5db61fd2f74283300066087ccafe8fb39d335899fe2fe2552acd2fb365"
+    },
+    {
+      "id": "img-frames-neonInk",
+      "archive": "archives/img-frames-neonInk.tar.br",
+      "target": "public/img/frames/neonInk",
+      "quality": 9,
+      "fileCount": 120,
+      "sourceBytes": 3563576,
+      "archiveBytes": 1735169,
+      "sha256": "a60756cc923a0dbf335d7008c365b9255ffde3db6e511773ae70c2cb499501eb"
+    },
+    {
+      "id": "img-frames-old",
+      "archive": "archives/img-frames-old.tar.br",
+      "target": "public/img/frames/old",
+      "quality": 9,
+      "fileCount": 138,
+      "sourceBytes": 83146087,
+      "archiveBytes": 78073863,
+      "sha256": "395ad1289132b96ad4fe99f86f7e4fc840e967bd17bfbaffc2ed6160e2d81348"
+    },
+    {
+      "id": "img-frames-omen",
+      "archive": "archives/img-frames-omen.tar.br",
+      "target": "public/img/frames/omen",
+      "quality": 9,
+      "fileCount": 46,
+      "sourceBytes": 37232424,
+      "archiveBytes": 34151423,
+      "sha256": "1ebf62913d78888c0473d2dda26c43664904056829063e166ba1946e243361b7"
+    },
+    {
+      "id": "img-frames-pipboy",
+      "archive": "archives/img-frames-pipboy.tar.br",
+      "target": "public/img/frames/pipboy",
+      "quality": 9,
+      "fileCount": 39,
+      "sourceBytes": 45129127,
+      "archiveBytes": 43317298,
+      "sha256": "2378ca0fd9f3d9a230d9af61841d31da89bc3279ac4e14a92043ca87118a1799"
+    },
+    {
+      "id": "img-frames-pixelTMT",
+      "archive": "archives/img-frames-pixelTMT.tar.br",
+      "target": "public/img/frames/pixelTMT",
+      "quality": 9,
+      "fileCount": 102,
+      "sourceBytes": 1721641,
+      "archiveBytes": 95090,
+      "sha256": "21b8f9668332d65d3451fae8a3fd827759be1eebb168cf39cad5d140e9bc845e"
+    },
+    {
+      "id": "img-frames-planechase",
+      "archive": "archives/img-frames-planechase.tar.br",
+      "target": "public/img/frames/planechase",
+      "quality": 9,
+      "fileCount": 14,
+      "sourceBytes": 12643680,
+      "archiveBytes": 6980253,
+      "sha256": "23fd7b6971c6ab107780bdad904fce2f463a0d7f37d708a7a7458c98ab2fff79"
+    },
+    {
+      "id": "img-frames-planeswalker",
+      "archive": "archives/img-frames-planeswalker.tar.br",
+      "target": "public/img/frames/planeswalker",
+      "quality": 9,
+      "fileCount": 306,
+      "sourceBytes": 37602848,
+      "archiveBytes": 32053120,
+      "sha256": "2114f5befbf450a4ab07a9875c76b7e5fdb2eeafebd94bceae1319b1a860ffb9"
+    },
+    {
+      "id": "img-frames-playtest",
+      "archive": "archives/img-frames-playtest.tar.br",
+      "target": "public/img/frames/playtest",
+      "quality": 9,
+      "fileCount": 32,
+      "sourceBytes": 23718,
+      "archiveBytes": 2603,
+      "sha256": "f610ae52d1ae4677269f401eda61fb0d54b41be3659d94584641d4ad7a87d9a8"
+    },
+    {
+      "id": "img-frames-promo",
+      "archive": "archives/img-frames-promo.tar.br",
+      "target": "public/img/frames/promo",
+      "quality": 9,
+      "fileCount": 132,
+      "sourceBytes": 16093578,
+      "archiveBytes": 14391460,
+      "sha256": "e33e73710b728375bc246bfd2e91a5472bbd657d95828c0bc1c16d3ddae20be9"
+    },
+    {
+      "id": "img-frames-ravnica",
+      "archive": "archives/img-frames-ravnica.tar.br",
+      "target": "public/img/frames/ravnica",
+      "quality": 9,
+      "fileCount": 68,
+      "sourceBytes": 14198913,
+      "archiveBytes": 13609334,
+      "sha256": "1c01c5338b074f1ac65237c436b18a60d6e04eaeb5a815c66ad5d414d5ec624e"
+    },
+    {
+      "id": "img-frames-saga",
+      "archive": "archives/img-frames-saga.tar.br",
+      "target": "public/img/frames/saga",
+      "quality": 9,
+      "fileCount": 259,
+      "sourceBytes": 143864583,
+      "archiveBytes": 135352739,
+      "sha256": "70d43ff1450ede44684bd2828aa46ec3d3c85bbab1a3adb22eaf23448bec4205"
+    },
+    {
+      "id": "img-frames-scroll",
+      "archive": "archives/img-frames-scroll.tar.br",
+      "target": "public/img/frames/scroll",
+      "quality": 9,
+      "fileCount": 76,
+      "sourceBytes": 52623226,
+      "archiveBytes": 49823053,
+      "sha256": "7e4bf4b8bfe709922d1f1d4fff4f121905b3b9b954b86dbe9dbc35bca9ef585c"
+    },
+    {
+      "id": "img-frames-seventh",
+      "archive": "archives/img-frames-seventh.tar.br",
+      "target": "public/img/frames/seventh",
+      "quality": 9,
+      "fileCount": 96,
+      "sourceBytes": 49802298,
+      "archiveBytes": 46976448,
+      "sha256": "77cee914677f3b74b7602d34249f3e366aa581a437bd803ce608552b6c5e1417"
+    },
+    {
+      "id": "img-frames-shatteredGlass",
+      "archive": "archives/img-frames-shatteredGlass.tar.br",
+      "target": "public/img/frames/shatteredGlass",
+      "quality": 9,
+      "fileCount": 10,
+      "sourceBytes": 5367516,
+      "archiveBytes": 5269013,
+      "sha256": "5d60fbb2716a0a3b002d39c010c204ef19762e15ba089e5a752f05c0e11b6ed0"
+    },
+    {
+      "id": "img-frames-showcaseMagnified",
+      "archive": "archives/img-frames-showcaseMagnified.tar.br",
+      "target": "public/img/frames/showcaseMagnified",
+      "quality": 9,
+      "fileCount": 98,
+      "sourceBytes": 150622433,
+      "archiveBytes": 147746854,
+      "sha256": "8aaa97af7a790cc190798466172b06dd7eb062aa930ae621851d3cbd96ff7129"
+    },
+    {
+      "id": "img-frames-sld",
+      "archive": "archives/img-frames-sld.tar.br",
+      "target": "public/img/frames/sld",
+      "quality": 9,
+      "fileCount": 64,
+      "sourceBytes": 11153453,
+      "archiveBytes": 10249489,
+      "sha256": "cb7d53a589ec5378fc7c00c90f0a7db04ac1aa25bc9d8572dab666ee89ffa4ff"
+    },
+    {
+      "id": "img-frames-snc",
+      "archive": "archives/img-frames-snc.tar.br",
+      "target": "public/img/frames/snc",
+      "quality": 9,
+      "fileCount": 142,
+      "sourceBytes": 25522241,
+      "archiveBytes": 24751495,
+      "sha256": "adce539819f20ad168a1cb8a2dc38c5bd36d995817f05fa2f651060259dce95b"
+    },
+    {
+      "id": "img-frames-snow",
+      "archive": "archives/img-frames-snow.tar.br",
+      "target": "public/img/frames/snow",
+      "quality": 9,
+      "fileCount": 12,
+      "sourceBytes": 1272856,
+      "archiveBytes": 1267956,
+      "sha256": "41fc4a4fc266a9ada4e9d75df0813d69c02c03e40e2651937cf61fc44883be15"
+    },
+    {
+      "id": "img-frames-station",
+      "archive": "archives/img-frames-station.tar.br",
+      "target": "public/img/frames/station",
+      "quality": 9,
+      "fileCount": 33,
+      "sourceBytes": 14324574,
+      "archiveBytes": 14125349,
+      "sha256": "3ea2ac15aa46bd8d936ca2d6c402721be40f2a0abb8fa7c614d88ab0e870e2d9"
+    },
+    {
+      "id": "img-frames-stellarSights",
+      "archive": "archives/img-frames-stellarSights.tar.br",
+      "target": "public/img/frames/stellarSights",
+      "quality": 9,
+      "fileCount": 119,
+      "sourceBytes": 51678002,
+      "archiveBytes": 48952212,
+      "sha256": "7cef83b900631c25fc807134d1a1d5a40f66ec7f6968c80958af78abe5ea6d65"
+    },
+    {
+      "id": "img-frames-storybook",
+      "archive": "archives/img-frames-storybook.tar.br",
+      "target": "public/img/frames/storybook",
+      "quality": 9,
+      "fileCount": 113,
+      "sourceBytes": 41807473,
+      "archiveBytes": 41064885,
+      "sha256": "fec81617e226f5c70cf8bc7718b159e019d681afd2e698c5709172a8616bba9b"
+    },
+    {
+      "id": "img-frames-tardis",
+      "archive": "archives/img-frames-tardis.tar.br",
+      "target": "public/img/frames/tardis",
+      "quality": 9,
+      "fileCount": 34,
+      "sourceBytes": 5810343,
+      "archiveBytes": 4872726,
+      "sha256": "2544dfada8f30fc69312a16a74f57192bde96ace3e311c45717bd53e5f357e2a"
+    },
+    {
+      "id": "img-frames-tarkir",
+      "archive": "archives/img-frames-tarkir.tar.br",
+      "target": "public/img/frames/tarkir",
+      "quality": 9,
+      "fileCount": 46,
+      "sourceBytes": 13075571,
+      "archiveBytes": 12595824,
+      "sha256": "823a363cb0ee8fa0220a58eadf35d6898ca2a223f77ab139f4a33dab37abc95d"
+    },
+    {
+      "id": "img-frames-textless",
+      "archive": "archives/img-frames-textless.tar.br",
+      "target": "public/img/frames/textless",
+      "quality": 9,
+      "fileCount": 264,
+      "sourceBytes": 32376457,
+      "archiveBytes": 28652365,
+      "sha256": "06e65988cc96d2dec45652b912933e1376a53d57dc3c8a3588dd394d639f37f0"
+    },
+    {
+      "id": "img-frames-token",
+      "archive": "archives/img-frames-token.tar.br",
+      "target": "public/img/frames/token",
+      "quality": 9,
+      "fileCount": 255,
+      "sourceBytes": 72632695,
+      "archiveBytes": 68072632,
+      "sha256": "2124447bbff38111a2153ebfc7c15823fa2908a3beb1dd05b87e7e4dd5e36eb2"
+    },
+    {
+      "id": "img-frames-ubold",
+      "archive": "archives/img-frames-ubold.tar.br",
+      "target": "public/img/frames/ubold",
+      "quality": 9,
+      "fileCount": 1,
+      "sourceBytes": 1877842,
+      "archiveBytes": 1880069,
+      "sha256": "f7f9a77fa3780ab7b8804446e88fe2b76c54052285b137d8dd6e48f78786f084"
+    },
+    {
+      "id": "img-frames-unfinity",
+      "archive": "archives/img-frames-unfinity.tar.br",
+      "target": "public/img/frames/unfinity",
+      "quality": 9,
+      "fileCount": 30,
+      "sourceBytes": 2797848,
+      "archiveBytes": 2331852,
+      "sha256": "992a345d644ad5300f85232572f8df072abb3d421b59ab8ebeb00d787c902a16"
+    },
+    {
+      "id": "img-frames-unstable",
+      "archive": "archives/img-frames-unstable.tar.br",
+      "target": "public/img/frames/unstable",
+      "quality": 9,
+      "fileCount": 37,
+      "sourceBytes": 399474,
+      "archiveBytes": 180941,
+      "sha256": "ee89ad18c77dd410e2b96213cf11cc3c8b1b7dd230542a3847739208cbc6d37b"
+    },
+    {
+      "id": "img-frames-vanguard",
+      "archive": "archives/img-frames-vanguard.tar.br",
+      "target": "public/img/frames/vanguard",
+      "quality": 9,
+      "fileCount": 2,
+      "sourceBytes": 810268,
+      "archiveBytes": 796581,
+      "sha256": "a4590e574a758bfc53013d0d864e6a7bc8dc551c831bd800368bd3dbd3842451"
+    },
+    {
+      "id": "img-frames-vault",
+      "archive": "archives/img-frames-vault.tar.br",
+      "target": "public/img/frames/vault",
+      "quality": 9,
+      "fileCount": 110,
+      "sourceBytes": 60212918,
+      "archiveBytes": 57292322,
+      "sha256": "e762fb9da7d30648d7ffefa5be324b4c27d9adf5b7f85fc6d0da4a9c191e7459"
+    },
+    {
+      "id": "img-frames-wanted",
+      "archive": "archives/img-frames-wanted.tar.br",
+      "target": "public/img/frames/wanted",
+      "quality": 9,
+      "fileCount": 44,
+      "sourceBytes": 53709111,
+      "archiveBytes": 45200164,
+      "sha256": "a246d497852330eb74929b041ae741e7d8fee96e01d860426ab380c0a48286ac"
+    },
+    {
+      "id": "img-frames-woodland",
+      "archive": "archives/img-frames-woodland.tar.br",
+      "target": "public/img/frames/woodland",
+      "quality": 9,
+      "fileCount": 57,
+      "sourceBytes": 33295657,
+      "archiveBytes": 32954891,
+      "sha256": "ab49d8dd12316f73522c5aeba4d9a957a1db40a0d00ce6d4c464a8ad3e1792b7"
+    },
+    {
+      "id": "gallery-img",
+      "archive": "archives/gallery-img.tar.br",
+      "target": "public/gallery/img",
+      "quality": 9,
+      "fileCount": 124,
+      "sourceBytes": 449128223,
+      "archiveBytes": 448713454,
+      "sha256": "6c954365016393110e8facaa51a1b63d1317b4e3a6543777a36dc883179a8956"
+    }
+  ]
+}
